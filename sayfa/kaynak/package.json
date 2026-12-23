@@ -1,0 +1,12 @@
+{
+  "name": "ghost-racing-sayfa",
+  "private": true,
+  "scripts": {
+    "three": "esbuild three-giris.js --bundle --minify --format=iife --global-name=THREE --outfile=three.paket.js --legal-comments=inline"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {}
+}
