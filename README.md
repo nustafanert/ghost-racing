@@ -34,7 +34,6 @@ Işıklar yeşil yanınca yarış başlar. İbre koyu sarı bölgeye gelince vit
 
 ```mermaid
 stateDiagram-v2
-    direction LR
     state "Bekle (000)" as B
     state "Işık 1 (100)" as I1
     state "Kayıt (101)" as K
@@ -79,7 +78,7 @@ Bu eşleştirme oyunun içinde de var. **Bloklar** düğmesi her öğenin hangi 
 
 ## Nasıl sınandı
 
-- Devre, ayrı yazılmış bir kural modeliyle normal ve yavaş modda 120.000'er saat kenarı boyunca karşılaştırıldı: `node devre/kaynak/testlogic.js`
+- Devre, ayrı yazılmış bir kural modeliyle normal ve yavaş modda 120.000'er saat kenarı boyunca karşılaştırıldı: `node devre/kaynak/testlogic.js`, yavaş mod için başına `SLOW=1`.
 - simulator.io'nun kendi motoru ile sayfadaki simülatör aynı tahtada aynı sonucu verdi.
 - 2B'den 3B'ye geçişte eski ve yeni sayfa aynı tuşlarla yedi senaryoda çalıştırıldı. 42.773 karede göstergeler ve durumlar birebir aynı kaldı.
 
